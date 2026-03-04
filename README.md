@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# tour-guide-agent
+### Tour-guide-agent
 
 This Agent is a Tour Guide Agent that helps users plan their trips by providing information about  attractions and activities It can also assist with transportation and accommodation guidance.
 
@@ -52,5 +51,5 @@ Setup your environment variable in .env  file. like OPENAI_API_KEY value
 run the server using :
     uvicorn main:app --reload --host 0.0.0.0 --port 8000
 =======
-# tour-guid-agent
->>>>>>> 647f0185f96aeebeeb81ac59ee75fcd59a187a0b
+<img width="1285" height="683" alt="1" src="https://github.com/user-attachments/assets/bacb4229-e696-4940-9969-7b1c7d5cd74a" />
+

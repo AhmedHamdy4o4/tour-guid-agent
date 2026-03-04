@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+    <head>
+        <!--css files-->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/normalize.css">
+        <link rel="stylesheet" href="css/all.min.css">
+        <!-- style sheet  -->
+        <link href="css/style.css" rel="stylesheet"> 
+        <title>Tour Guide</title>
+    </head>
+
+<body>
+    <div class="container">
+        <h1>Tour Guide Agent</h1>
+        <p class="subtitle">Give details about your journey like destination,duration and budget.<br> let AI plan it for you </p>
+
+        <textarea id="queryInput" placeholder="e.g. I want to travel to Japan for 10 days with a $3000 budget. I love temples, nature, and local street food. Avoid crowded tourist traps."></textarea>
+
+        <button id="planBtn" onclick="planTrip()">Plan My Journey</button>
+
+        <div class="loader" id="loader">
+        <span class="spinner"></span> Planning your trip, this may take a minute...
+        </div>
+
+        <div class="result" id="result"></div>
+    </div>
+    <script src="main.js"></script>
+
+</body>
+</html>

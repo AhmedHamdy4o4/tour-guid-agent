@@ -48,11 +48,8 @@ pip .evn.example .env
 Setup your environment variable in .env  file. like OPENAI_API_KEY value 
 
 
-# run the server using :
-    ```bash 
+### run the server using :
     uvicorn main:app --reload --host 0.0.0.0 --port 8000
-    ```
-    
-=======
-![Uploading 1.png…]()
+    ![Uploading 1.png…]()
 
+=======

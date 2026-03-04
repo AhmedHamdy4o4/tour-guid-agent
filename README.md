@@ -50,6 +50,5 @@ Setup your environment variable in .env  file. like OPENAI_API_KEY value
 
 ### run the server using :
     uvicorn main:app --reload --host 0.0.0.0 --port 8000
-    ![Uploading 1.png…]()
-
 =======
+<img width="1285" height="683" alt="1" src="https://github.com/user-attachments/assets/73ce8a13-a333-4254-a7db-d089e68261ce" />
